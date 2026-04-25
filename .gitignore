@@ -1,0 +1,17 @@
+# Python Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Environment Variables
+.env

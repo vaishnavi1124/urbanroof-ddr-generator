@@ -1,0 +1,23 @@
+{
+  "propertyDetails": {
+    "propertyType": "Flat",
+    "floors": "11",
+    "inspectionDate": "27.09.2022",
+    "inspectedBy": "Krushna & Mahesh",
+    "overallScore": "85.71%",
+    "flatNumber": "103",
+    "previousAudit": "No",
+    "previousRepair": "No"
+  },
+  "executiveSummary": "The inspection revealed widespread dampness and leakage issues across multiple areas of Flat No. 103, including the Hall, Bedrooms, Kitchen, and Parking ceiling. Key contributing factors identified are gaps in tile joints, tile hollowness in bathrooms, plumbing issues, and external wall cracks. Thermal imaging confirmed cold spots consistent with moisture presence in affected wall areas.",
+  "issueSummary": [
+    {
+      "id": "1",
+      "impactedArea": "Observed dampness at the skirting level of Hall of Flat No. 103",
+      "exposedArea": "Observed gaps between the tile joints of Common Bathroom of Flat No. 103",
+      "severity": "High"
+    },
+    {
+      "id": "2",
+      "impactedArea": "Observed dampness at the skirting level of the Common Bedroom of Flat No. 103",
+      "exposedArea":
